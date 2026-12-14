@@ -1,1 +1,21 @@
+body{
+    background: #141322;
+    color: white;
+}
 
+a{
+    color: #e037fa;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+h1 {
+    background-color: #242135;
+    background-image: url('background2.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 100px 16px;
+    text-align: center;
+    text-shadow: 0 2px 6px black;
+}
