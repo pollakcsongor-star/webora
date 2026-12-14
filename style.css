@@ -9,6 +9,10 @@ a{
     font-weight: bold;
 }
 
+a:hover {
+    font-size: 105%;
+}
+
 h1 {
     background-color: #242135;
     background-image: url('background2.jpg');
